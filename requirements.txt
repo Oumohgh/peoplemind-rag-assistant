@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pypdf
+pymupdf
+langchain-core
+langchain-text-splitters
+langchain-chroma
+chromadb
+langchain-huggingface
+sentence-transformers>=5.2
+langchain-groq
+gradio>=5.0
+ipykernel
+python-dotenv
+pytest==8.4.2
+httpx
