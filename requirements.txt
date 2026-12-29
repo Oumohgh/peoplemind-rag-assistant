@@ -4,7 +4,7 @@ pydantic-settings
 pypdf
 pymupdf
 langchain-core
-langchain-text-splitters
+langchain-text-splitters==1.1.3
 langchain-chroma
 chromadb
 langchain-huggingface
@@ -15,3 +15,4 @@ ipykernel
 python-dotenv
 pytest==8.4.2
 httpx
+langchain.=1.3.1
